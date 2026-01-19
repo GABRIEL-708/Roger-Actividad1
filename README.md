@@ -154,14 +154,7 @@ SOURCE 04_consulta2_polizas_vehiculos.sql;
 - Las infracciones se correlacionan con los accidentes para mayor realismo
 - Los montos de pólizas y daños son ficticios y solo para propósitos educativos
 
-## Mejoras Sugeridas
-
-Para expandir este proyecto, puedes:
-1. Agregar una tabla de "Reclamaciones" para gestionar seguros
-2. Agregar una tabla de "Terceros" involucrados en accidentes
-3. Crear vistas para reportes específicos
-4. Implementar triggers para actualizar automáticamente estados
-5. Agregar más registros históricos para análisis más profundos
 
 ---
 **Proyecto creado en:** 15 de enero de 2026
+
